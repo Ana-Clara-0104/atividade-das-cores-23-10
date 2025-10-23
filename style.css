@@ -1,0 +1,44 @@
+#red {
+    color: rgb(238, 0, 0);      
+}
+
+#blue {
+ color: rgb(0, 47, 255); 
+}
+
+#orange {
+    color:rgb(252, 172, 24);   
+}
+
+#green {
+color: rgb(2, 141, 2);
+}
+
+#yellow {
+    color: rgb(255, 225, 0);    
+}
+
+.vermelho{
+    font-weight: normal;
+}
+
+.azul{
+    font-weight: normal;
+}
+
+.laranja {
+    font-weight: normal;
+}
+
+.verde {
+    font-weight: normal;
+}
+
+.amarelo {
+    font-weight: normal;
+}
+
+img {
+    height: 200px;
+    width: 200px;
+}
